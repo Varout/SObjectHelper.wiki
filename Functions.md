@@ -1,6 +1,4 @@
-# Available Functions
-
-## Static Functions
+## Public Static Functions
 
 | Function                               | Return Type   | Description                                                           |
 |:---------------------------------------|:--------------|:----------------------------------------------------------------------|
