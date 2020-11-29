@@ -1,9 +1,9 @@
 ## Public Static Functions
 
-| Function                               | Return Type   | Description                                                           |
-|:---------------------------------------|:--------------|:----------------------------------------------------------------------|
-| `SObjectUtil.getSetOfOrgSObjects();`   | `Set<String>` | A set of all SObjects in the Salesforce Org. Including setup objects. |
-| `SObjectUtil.orgUsesPersonAccounts();` | `Boolean`     | Returns true if the Salesforce Org uses Person Accounts.              |
+| Function                                 | Return Type   | Description                                                           |
+|:-----------------------------------------|:--------------|:----------------------------------------------------------------------|
+| `SObjectHelper.getSetOfOrgSObjects();`   | `Set<String>` | A set of all SObjects in the Salesforce Org. Including setup objects. |
+| `SObjectHelper.orgUsesPersonAccounts();` | `Boolean`     | Returns true if the Salesforce Org uses Person Accounts.              |
 
 
 ## Public Non-Static Functions
