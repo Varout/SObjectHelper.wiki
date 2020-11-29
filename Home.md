@@ -19,5 +19,5 @@ The metadata files for these two are not included and should run with the latest
 
 | File Name             | Description          |
 |:----------------------|:---------------------|
-| SObjectHelper.cls     | The utility class.   |
+| SObjectHelper.cls     | The helper class.    |
 | SObjectHelperTest.cls | The unit test class. |
